@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe do Rosto</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza-medio: #a6a6a6;
+  --preto: #000000;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  color: var(--preto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza-medio)
+  );
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--branco); /* branco */
+  font-weight: bold; /* negrito */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5); /* sombreamento */
+}
+
+/* Subtítulo */
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold; /* negrito */
+  color: var(--azul-escuro);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4); /* sombreamento */
+}
+
+
+/* Container principal da imagem e textos */
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 40px;
+  flex-wrap: nowrap; /* NÃO empilhar */
+}
+
+/* Colunas de texto */
+.text-column {
+  width: 25%;
+  min-width: 220px; /* Garante mínimo para textos */
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  color: var(--preto);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.text-column h3 {
+  color: var(--azul-escuro);
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* Coluna central da imagem */
+.main-img {
+  width: 40%;
+  min-width: 300px; /* garante que não encolha demais */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-img img {
+  max-width: 100%;
+  max-height: 80vh;
+  border: 5px solid var(--branco);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.main-img img:hover {
+  transform: scale(1.05);
+}
+
+/* Botão voltar */
+.back-button {
+  text-align: center;
+  padding: 20px;
+}
+
+.back-button a {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  color: var(--branco);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button a:hover {
+  background: var(--azul-claro);
+}
+
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+}
+
+/* Responsivo: colunas empilham apenas em telas muito pequenas */
+@media (max-width: 1000px) {
+  .main-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .text-column, .main-img {
+    width: 90%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitle">Dicas de maquilhagem</div>
+
+<div class="main-container">
+  <div class="text-column" id="pele-escura"></div>
+
+  <div class="main-img">
+    <img id="rosto-detalhe" src="" alt="Rosto">
+  </div>
+
+  <div class="text-column" id="pele-clara"></div>
+</div>
+
+<div class="back-button">
+  <a href="galeria.html">← Voltar à Galeria</a>
+</div>
+
+<footer></footer>
+
+<script>
+// Ler o parâmetro da URL
+const params = new URLSearchParams(window.location.search);
+const imgName = params.get('img');
+
+// Mapear nome para imagem final
+const imagens = {
+  'coracao': 'coracao.png',
+  'trianguloinvertido': 'trianguloinvertido.jpg',
+  'retangular': 'retangular.jpg',
+  'oval': 'oval.jpg',
+  'longo': 'longo.jpg',
+  'quadrado': 'quadrado.jpg',
+  'redondo': 'redondo.jpg',
+  'diamante': 'diamante.jpg'
+};
+
+const imgElement = document.getElementById('rosto-detalhe');
+if(imagens[imgName]){
+  imgElement.src = imagens[imgName];
+} else {
+  imgElement.src = 'coracao.png'; // default
+}
+
+// Apenas para a primeira imagem (Coração), adiciona textos laterais
+if(imgName === 'coracao'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Realçar os traços naturais e dar uma profundidade com tons ricos.<br><br>
+    <strong>Base:</strong> Uma cobertura uniforme, com acabamento luminoso.<br>
+    <strong>Contorno:</strong> Com tons quentes, um acastanhado, nas laterais da testa e abaixo das maçãs do rosto, esfumar bem.<br>
+    <strong>Blush:</strong> Utilizar tons terracota, coral intenso ou ameixa.<br>
+    <strong>Iluminador:</strong> Aplicar um dourado, bronze ou cobre, nas maçãs do rosto e de leve nas têmporas.<br>
+    <strong>Olhos:</strong> Usar sombras em tons quentes e profundos (dourado, bronze, cobre, vinho). E aplicar um delineado mais marcado ou esfumado, dando destaque ao olhar.<br>
+    <strong>Lábios:</strong> Utilizar um nude quente, castanho claro, vinho ou vermelho, para valorizar os lábios.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo: Dar cor ao rosto sem pesar o rosto.<br><br>
+    <strong>Base:</strong> De tom uniforme, com acabamento natural.<br>
+    <strong>Contorno:</strong> Usa um contorno suave (1–2 tons acima da cor da pele) nas laterais da testa e um abaixo das maçãs do rosto, esfumando na direção das orelhas. O contorno tem de ser suave no queixo.<br>
+    <strong>Blush:</strong> Aplicar tons rosa suave (como a cor pêssego), nas maçãs do rosto e esfumando na horizontal.<br>
+    <strong>Iluminador:</strong> Um tom de champanhe ou pérola, no topo das maçãs do rosto e um toque de leve no arco do cupido.<br>
+    <strong>Olhos:</strong> Sombras de tons nudes (bege, taupe, rosé). Um delineado fino para dar maior profundidade ao olhar.<br>
+    <strong>Lábios:</strong> Aplicar um tom nude rosado, ou um vermelho clássico para destaque.
+  `;
+}
+if(imgName === 'trianguloinvertido'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo:  Criar proporção entre a parte superior e inferior do rosto.<br><br>
+    <strong>Base:</strong> Cobertura uniforme com acabamento luminoso é a mais indicada.<br>
+    <strong>Contorno:</strong> Tons quentes acastanhados nas laterais da testa e têmporas; no queixo, aplicação discreta.<br>
+    <strong>Blush:</strong> Terracota, coral ou ameixa aplicados abaixo das maçãs do rosto reforçam a base do rosto.<br>
+    <strong>Iluminador:</strong> Dourado ou cobre nas maçãs do rosto e levemente no queixo acrescentam equilíbrio.<br>
+    <strong>Olhos:</strong> Sombras quentes com eyeliner moderado valorizam sem pesar a pálpebra superior.<br>
+    <strong>Lábios:</strong> Nude quente, castanho claro, vinho ou vermelho proporcionam harmonia final.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo:  Harmonizar testa larga com queixo mais fino.<br><br>
+    <strong>Base:</strong> Tom uniforme com acabamento natural e leve luminosidade evita sobrecarregar a parte superior.<br>
+    <strong>Contorno:</strong>Aplicado nas laterais da testa e têmporas para suavizar a largura; no queixo utiliza-se apenas se necessário e de forma muito leve.<br>
+    <strong>Blush:</strong> Rosa suave ou pêssego colocados ligeiramente abaixo das maçãs do rosto ajudam a criar volume na parte inferior.<br>
+    <strong>Iluminador:</strong>  Champanhe ou pérola no topo das maçãs do rosto e um toque subtil no queixo equilibram o formato.<br>
+    <strong>Olhos:</strong> Tons nude (bege, rosé, taupe) com eyeliner fino e moderado evitam ampliar a zona superior.<br>
+    <strong>Lábios:</strong> Nude rosado, gloss para dar volume ou vermelho clássico equilibram o destaque facial.
+  `;
+}
+if(imgName === 'retangular'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Equilibrar proporções e intensificar a profundidade.<br><br>
+    <strong>Base:</strong> Cobertura uniforme com brilho natural.<br>
+    <strong>Contorno:</strong> Tons quentes acastanhados no topo da testa, no queixo e suavemente abaixo das maçãs do rosto.<br>
+    <strong>Blush:</strong> Terracota, coral intenso ou ameixa aplicados na horizontal.<br>
+    <strong>Iluminador:</strong>  Dourado ou bronze evidenciam as maçãs do rosto.<br>
+    <strong>Olhos:</strong> Tons quentes e profundos esfumados lateralmente com eyeliner suave ou esbatido.<br>
+    <strong>Lábios:</strong>Nude quente, castanho claro, vinho ou vermelho completam a maquilhagem.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo: Reduzir visualmente o comprimento e suavizar as linhas.<br><br>
+    <strong>Base:</strong>  Um tom uniforme com acabamento natural ou ligeiramente luminoso é o mais indicado.<br>
+    <strong>Contorno:</strong>Trabalhado no topo da testa e no queixo para encurtar visualmente; abaixo das maçãs do rosto aplica-se de forma subtil e bem esfumada.<br>
+    <strong>Blush:</strong> Rosa suave ou pêssego aplicados horizontalmente criam ilusão de largura.<br>
+    <strong>Iluminador:</strong> Champanhe ou pérola apenas nas maçãs do rosto.<br>
+    <strong>Olhos:</strong> Tons nude esfumados lateralmente com eyeliner discreto e ligeiramente alongado.<br>
+    <strong>Lábios:</strong>Nude rosado para equilíbrio ou vermelho clássico para maior impacto.
+  `;
+}
+if(imgName === 'oval'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Realçar o rosto de forma subtil.<br><br>
+    <strong>Base:</strong>  Luminosidade equilibrada é a melhor opção.<br>
+    <strong>Contorno:</strong> Um acastanhado suave abaixo das maçãs do rosto acrescenta definição.<br>
+    <strong>Blush:</strong> Ameixa, coral ou terracota trazem vivacidade.<br>
+    <strong>Iluminador:</strong> Dourado ou cobre iluminam o rosto.<br>
+    <strong>Olhos:</strong> Bronze, dourado ou vinho criam profundidade.<br>
+    <strong>Lábios:</strong> Nude quente, vinho ou vermelho completam o conjunto.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo: Preservar a harmonia natural.<br><br>
+    <strong>Base:</strong> Aposta-se numa base leve e natural.<br>
+    <strong>Contorno:</strong> Pode ser aplicado suavemente abaixo das maçãs do rosto e, se necessário, na testa.<br>
+    <strong>Blush:</strong> Rosa suave ou pêssego aplicados nas maçãs do rosto realçam o formato.<br>
+    <strong>Iluminador:</strong> Champanhe no topo das maçãs e no arco do cupido intensifica a luz.<br>
+    <strong>Olhos:</strong> Tons nude com eyeliner fino mantêm a elegância.<br>
+    <strong>Lábios:</strong> Nude rosado ou vermelho clássico são escolhas equilibradas.
+  `;
+}
+if(imgName === 'longo'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Promover equilíbrio e profundidade.<br><br>
+    <strong>Base:</strong>Opta-se por acabamento luminoso e natural<br>
+    <strong>Contorno:</strong> Tons quentes reforçam o topo da testa e o queixo.<br>
+    <strong>Blush:</strong> Terracota ou ameixa aplicados horizontalmente suavizam o comprimento.<br>
+    <strong>Iluminador:</strong> Dourado destaca as maçãs do rosto.<br>
+    <strong>Olhos:</strong> Tons quentes esfumados lateralmente complementam o formato.<br>
+    <strong>Lábios:</strong> Nude quente, vinho ou vermelho são escolhas harmoniosas.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo:Encurtar visualmente o rosto.<br><br>
+    <strong>Base:</strong> Utiliza-se base no tom da pele com acabamento natural.<br>
+    <strong>Contorno:</strong> É aplicado no topo da testa, junto à raiz do cabelo, e no queixo. A zona abaixo das maçãs do rosto recebe um sombreado suave, evitando descer demasiado.<br>
+    <strong>Blush:</strong>  Tons pêssego ou rosa são colocados horizontalmente para criar equilíbrio.<br>
+    <strong>Iluminador:</strong> Deve restringir-se às maçãs do rosto, evitando testa e queixo.<br>
+    <strong>Olhos:</strong> Tons nude suaves, esfumados na horizontal, ajudam a “alargar” visualmente. O eyeliner pode ser discreto.<br>
+    <strong>Lábios:</strong> Nude rosado ou vermelho clássico são opções adequadas.
+  `;
+}
+if(imgName === 'quadrado'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Atenuar ângulos e realçar os traços naturais.<br><br>
+    <strong>Base:</strong> Um acabamento luminoso contribui para suavizar o rosto.<br>
+    <strong>Contorno:</strong> Tons quentes são esbatidos nas laterais do maxilar e da testa.<br>
+    <strong>Blush:</strong> Coral intenso ou terracota acrescentam vitalidade.<br>
+    <strong>Iluminador:</strong> Bronze ou dourado destacam as maçãs do rosto.<br>
+    <strong>Olhos:</strong> Dourado, cobre ou vinho combinam com eyeliner esfumado.<br>
+    <strong>Lábios:</strong> Castanho claro, vinho ou vermelho finalizam o visual.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo: Suavizar os ângulos do rosto.<br><br>
+    <strong>Base:</strong> Prefere-se acabamento natural e uniforme.<br>
+    <strong>Contorno:</strong> Trabalha-se nas laterais da testa e no maxilar, esbatendo bem para suavizar as linhas.<br>
+    <strong>Blush:</strong> Rosa suave ou pêssego aplicados de forma arredondada equilibram os traços.<br>
+    <strong>Iluminador:</strong> Champanhe no topo das maçãs do rosto confere luminosidade.<br>
+    <strong>Olhos:</strong> Tons nude suaves com eyeliner fino valorizam o olhar.<br>
+    <strong>Lábios:</strong> Nude rosado ou vermelho clássico complementam a maquilhagem.
+  `;
+}
+if(imgName === 'redondo'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Definir e conferir profundidade do rosto.<br><br>
+    <strong>Base:</strong> Aconselha-se cobertura uniforme com acabamento luminoso.<br>
+    <strong>Contorno:</strong> Tons quentes acastanhados são trabalhados nas laterais da testa e abaixo das maçãs do rosto, esfumando para cima.<br>
+    <strong>Blush:</strong> Terracota, coral intenso ou ameixa aplicados na diagonal ajudam a estruturar o rosto.<br>
+    <strong>Iluminador:</strong>  Dourado ou bronze realçam as maçãs do rosto e podem ser aplicados subtilmente no nariz.<br>
+    <strong>Olhos:</strong> Dourado, cobre, bronze ou vinho harmonizam com eyeliner mais alongado.<br>
+    <strong>Lábios:</strong> Nude quente, castanho claro, vinho ou vermelho completam a maquilhagem.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo: Afinar e alongar o rosto, criando maior definição.<br><br>
+    <strong>Base:</strong>  Recomenda-se a aplicação de um tom uniforme com acabamento natural.<br>
+    <strong>Contorno:</strong> Aplica-se nas laterais da testa e abaixo das maçãs do rosto em direcção às têmporas, podendo reforçar ligeiramente as laterais do maxilar. A esfumagem deve ser feita na diagonal para potenciar o efeito alongado.<br>
+    <strong>Blush:</strong> Tons rosa suaves ou pêssego resultam bem quando colocados acima das maçãs do rosto e esfumados na diagonal.<br>
+    <strong>Iluminador:</strong> Um tom champanhe ou pérola pode ser aplicado no topo das maçãs do rosto e no centro da testa e do queixo.<br>
+    <strong>Olhos:</strong>  Tons nude (bege, taupe, rosé) valorizam o olhar, complementados com eyeliner ligeiramente alongado.<br>
+    <strong>Lábios:</strong> A escolha pode recair sobre nude rosado ou vermelho clássico para maior destaque.
+  `;
+}
+if(imgName === 'diamante'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Equilibrar testa, maçãs do rosto e queixo.<br><br>
+    <strong>Base:</strong> Acabamento matte ou natural favorece este formato.<br>
+    <strong>Contorno:</strong> Tons quentes aplicados na testa e no queixo criam proporção.<br>
+    <strong>Blush:</strong>  Ameixa ou terracota suave valorizam a expressão.<br>
+    <strong>Iluminador:</strong> Dourado nas maçãs do rosto e têmporas acrescenta luz.<br>
+    <strong>Olhos:</strong> Dourado ou vinho esfumados de forma arredondada complementam o formato.<br>
+    <strong>Lábios:</strong> Nude, vinho ou vermelho são adequados.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo:  Atenuar a proeminência das maçãs do rosto.<br><br>
+    <strong>Base:</strong> Um acabamento matte ou natural suave é indicado.<br>
+    <strong>Contorno:</strong> Aplica-se discretamente na testa e no queixo, evitando intensificar as maçãs.<br>
+    <strong>Blush:</strong>  Colocado mais ao centro das maçãs do rosto e esbatido delicadamente.<br>
+    <strong>Iluminador:</strong>  Aplicação leve no topo das maçãs do rosto.<br>
+    <strong>Olhos:</strong> Sombras nude esfumadas suavemente e eyeliner discreto equilibram o visual.<br>
+    <strong>Lábios:</strong> Nude ou vermelho clássico harmonizam o conjunto.
+  `;
+}
+</script>
+
+</body>
+</html>

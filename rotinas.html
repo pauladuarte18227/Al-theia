@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Dicas de Rotinas de Cuidados</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+    --azul-escuro: #0036ad;
+    --azul-claro: #71b7ff;
+    --cinza: #a6a6a6;
+    --cinza-medio: #bdbdbd;
+    --branco: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", Times, serif;
+    background: white;
+    text-align: center;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza));
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 85px;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+.subtitulo {
+    font-size: 24px;
+    color: var(--azul-escuro);
+    margin-top: 15px;
+    font-weight: bold;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+    margin-top: 15px;
+}
+
+/* Colunas */
+.colunas {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.coluna {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.coluna h2 {
+    color: var(--azul-escuro);
+    font-size: 30px;
+}
+
+/* Containers */
+.container {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* CARDS */
+.card {
+  background: linear-gradient(135deg, 
+    rgba(0, 54, 173, 0.4),
+    rgba(113, 183, 255, 0.4),
+    rgba(166, 166, 166, 0.4)
+  );
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  border: 1px solid var(--cinza);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* QUADRADO (ALTERAÇÃO: TEXTO CENTRADO) */
+.quadrado {
+    background: #f5f5f5;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.quadrado h3 {
+    margin: 0;
+    color: var(--azul-escuro);
+}
+
+.conteudo {
+    font-size: 14px;
+    color: black;
+    text-align: left;
+}
+
+/* BOTÃO VOLTAR */
+.voltar-galeria {
+    margin: 40px 0 10px;
+    text-align: center;
+}
+
+.botao-voltar {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+    color: var(--branco);
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-voltar:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    height: 60px;
+    background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza));
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitulo">
+    Dicas de Rotinas de Cuidados Diurnos e Noturnos
+</div>
+
+<!-- MULHERES -->
+<div class="coluna">
+<h2>Mulheres</h2>
+
+<div class="container">
+
+  <div class="card"><a href="rotmoleosa.html">
+    <div class="quadrado"><h3>Pele Oleosa</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rotmseca.html">
+    <div class="quadrado"><h3>Pele Seca</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rotmsensivel.html">
+    <div class="quadrado"><h3>Pele Sensível</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rotmmista.html">
+    <div class="quadrado"><h3>Pele Mista</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rotmacneica.html">
+    <div class="quadrado"><h3>Pele Acneica</h3></div>
+  </a></div>
+
+</div>
+</div>
+
+<!-- HOMENS -->
+<div class="coluna">
+<h2>Homens</h2>
+
+<div class="container">
+
+  <div class="card"><a href="rotholeosa.html">
+    <div class="quadrado"><h3>Pele Oleosa</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rothseca.html">
+    <div class="quadrado"><h3>Pele Seca</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rothsensivel.html">
+    <div class="quadrado"><h3>Pele Sensível</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rothmista.html">
+    <div class="quadrado"><h3>Pele Mista</h3></div>
+  </a></div>
+
+  <div class="card"><a href="rothacneica.html">
+    <div class="quadrado"><h3>Pele Acneica</h3></div>
+  </a></div>
+
+</div>
+</div>
+
+<div class="voltar-galeria">
+    <a href="galeria.html" class="botao-voltar">
+        Voltar à galeria
+    </a>
+</div>
+
+<footer></footer>
+
+</body>
+</html>

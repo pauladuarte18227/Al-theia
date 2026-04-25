@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe do Rosto</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza-medio: #a6a6a6;
+  --preto: #000000;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  color: var(--preto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza-medio)
+  );
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--branco);
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.text-column {
+  width: 40%;
+  min-width: 300px;
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  color: var(--preto);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.manha-noite {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  margin-top: 15px;
+}
+
+.back-button {
+  text-align: center;
+  padding: 20px;
+}
+
+.back-button a {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  color: var(--branco);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button a:hover {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  transform: scale(1.05);
+}
+
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitle">Pele Sensivel</div>
+
+<div class="main-container">
+  <div class="text-column">
+
+<p class="manha-noite">Manhã</p>
+
+<p><strong>Limpeza:</strong> Deve optar por um produto de limpeza suave, sem perfume e sem álcool, que respeite a barreira cutânea e evite irritações, mantendo a pele limpa sem causar repuxar ou vermelhidão.</p>
+<p>Exemplos: La Roche-Posay Toleriane Dermo Nettoyant, CeraVe Gel de Limpeza Hidratante</p>
+
+<p><strong>Tónico:</strong> Deve aplicar um tónico calmante que ajude a reduzir a sensibilidade da pele, aliviar vermelhidão e reforçar a hidratação, preparando a pele para os cuidados seguintes sem agressão.</p>
+<p>Exemplos: Bioderma Sensibio Tónico, Eau Thermale Avène Água Termal</p>
+
+<p><strong>Sérum:</strong> Deve utilizar um sérum com ingredientes calmantes como pantenol, niacinamida ou aloe vera, que ajudem a reduzir irritação, fortalecer a barreira cutânea e aumentar o conforto da pele.</p>
+<p>Exemplos: La Roche-Posay Toleriane Ultra Dermallergo, SVR Sensifine Sérum</p>
+
+<p><strong>Hidratante:</strong> Deve optar por um creme específico para pele sensível, com fórmula minimalista e hipoalergénica, que ajude a restaurar a barreira cutânea e a manter a pele protegida ao longo do dia.</p>
+<p>Exemplos: La Roche-Posay Toleriane Sensitive, Avène Tolérance Control</p>
+
+<p><strong>Protetor solar:</strong> Deve utilizar um protetor solar mineral ou especialmente formulado para pele sensível, que proteja eficazmente dos raios UV sem causar irritação ou ardor.</p>
+<p>Exemplos: Avène Mineral SPF50+, ISDIN Fusion Mineral</p>
+
+<p class="manha-noite">Noite</p>
+
+<p><strong>Limpeza:</strong> Deve realizar uma limpeza suave para remover impurezas, poluição e resíduos do dia, sem agredir a pele sensível nem comprometer a sua barreira natural.</p>
+<p>Exemplos: La Roche-Posay Toleriane Dermo Nettoyant, CeraVe Gel de Limpeza Hidratante</p>
+
+<p><strong>Tratamento:</strong> Pode aplicar um sérum calmante ou reparador da barreira cutânea, que ajude a reduzir irritação, vermelhidão e desconforto, promovendo regeneração durante a noite.</p>
+<p>Exemplos: Cicaplast B5 Sérum, Eucerin UltraSensitive</p>
+
+<p><strong>Hidratante:</strong> Deve finalizar com um creme nutritivo, hipoalergénico e reparador, que ajude a restaurar a pele durante a noite e a reduzir a sensibilidade no dia seguinte.</p>
+<p>Exemplos: Avène Tolérance Control, La Roche-Posay Toleriane Ultra</p>
+
+  </div>
+</div>
+
+<div class="back-button">
+  <a href="rotinas.html">← Voltar a Rotinas</a>
+</div>
+<footer></footer>
+
+</body>
+</html>

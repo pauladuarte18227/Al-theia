@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe do Rosto</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza-medio: #a6a6a6;
+  --preto: #000000;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  color: var(--preto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza-medio)
+  );
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--branco);
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+/* Subtítulo */
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+/* Container principal */
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Coluna de texto */
+.text-column {
+  width: 40%;
+  min-width: 300px;
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  color: var(--preto);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.manha-noite {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  margin-top: 15px;
+}
+
+/* Botão voltar */
+.back-button {
+  text-align: center;
+  padding: 20px;
+}
+
+.back-button a {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  color: var(--branco);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button a:hover {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  transform: scale(1.05);
+}
+
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitle">Pele Acneica</div>
+
+<div class="main-container">
+  <div class="text-column">
+<p class="manha-noite">Manhã</p>
+
+<p><strong>Limpeza:</strong> Gel com ácido salicílico.</p>
+<p>Exemplos: CeraVe Gel Limpeza Imperfeições, Avène Cleanance Comedomed+</p>
+<p>Este passo ajuda a remover o excesso de oleosidade, desobstruir os poros e prevenir o aparecimento de borbulhas e pontos negros, mantendo a pele mais limpa e equilibrada ao longo do dia.</p>
+
+<p><strong>Hidratante:</strong> Produto leve não comedogénico.</p>
+<p>Exemplos: CeraVe Loção Facial PM, La Roche-Posay Effaclar H</p>
+<p>Mesmo peles acneicas precisam de hidratação para evitar efeito rebote (produção excessiva de oleosidade). Este tipo de hidratante mantém a pele equilibrada sem obstruir os poros.</p>
+
+<p><strong>Protetor solar:</strong> Oil-free e não comedogénico.</p>
+<p>Exemplos: ISDIN Fusion Water Oil Control, La Roche-Posay Anthelios Anti-Imperfeições</p>
+<p>Protege contra os raios UV, evita manchas pós-acne e previne o envelhecimento precoce, sendo essencial mesmo em dias nublados ou em ambientes fechados.</p>
+
+<p class="manha-noite">Noite</p>
+
+<p><strong>Limpeza:</strong> Limpeza profunda (remover resíduos de maquilhagem, poluição, protetor solar).</p>
+<p>Exemplos: CeraVe Gel de Limpeza, La Roche-Posay Effaclar Gel</p>
+<p>Ajuda a desobstruir os poros acumulados ao longo do dia, reduzindo inflamações e preparando a pele para os tratamentos noturnos.</p>
+
+<p><strong>Tratamento:</strong> Produto anti-acne com retinol ou ácido salicílico.</p>
+<p>Exemplos: La Roche-Posay Retinol B3, The Ordinary Salicylic Acid 2%</p>
+<p>Estes ativos aceleram a renovação celular, ajudam a reduzir borbulhas ativas, marcas de acne e a melhorar a textura geral da pele.</p>
+
+<p><strong>Hidratante:</strong> Creme leve reparador não comedogénico.</p>
+<p>Exemplos: CeraVe PM, La Roche-Posay Cicaplast B5</p>
+<p>Acalma a pele após o tratamento noturno, ajuda na reparação da barreira cutânea e reduz irritações causadas por ativos anti-acne.</p>
+
+
+  </div>
+</div>
+<div class="back-button">
+  <a href="rotinas.html">← Voltar a Rotinas</a>
+</div>
+<footer></footer>
+
+</body>
+</html>

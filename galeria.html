@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Alétheia - Galeria</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza: #a6a6a6;
+ }
+
+/* FUNDO */
+body {
+  margin: 0;
+  height: 100%;
+  font-family: "Times New Roman", Times, serif;
+  display: flex;
+  position: relative;
+  background: white;
+}
+
+body::before {
+  content: none;
+}
+
+/* MENU VERTICAL */
+.sidebar {
+  width: 90px;
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza)
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 30px;
+  position: fixed;
+  height: 100vh;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  margin: 25px 0;
+  font-size: 34px;
+}
+
+/* CONTEÚDO */
+.main {
+  margin-left: 90px;
+  width: calc(100% - 90px);
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza)
+  );
+  color: white;
+  padding: 30px;
+  text-align: center;
+  font-size: 85px;
+  letter-spacing: 4px;
+  text-shadow: 3px 3px 10px rgba(0,0,0,0.6);
+
+  position: relative;
+}
+
+/* LOGOTIPO NO CABEÇALHO */
+header img {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.4;
+  height: 80%;
+}
+
+/* Galeria */
+.container {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+  border: 1px solid var(--cinza);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Área da imagem */
+.image-box {
+  position: relative;
+  height: 300px;
+  background: white;
+}
+
+/* Título */
+.titulo {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza));
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-weight: bold;
+}
+
+/* 🔥 IMAGENS AJUSTADAS AO QUADRO (CORRETO) */
+.image-box img {
+  position: absolute;
+
+  max-width: 80%;
+  max-height: 76%;
+
+  width: auto;
+  height: auto;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  object-fit: contain;
+
+  padding: 35px;
+
+  transition: opacity 0.4s;
+}
+
+.image-box img.foto {
+  opacity: 0;
+}
+
+.image-box:hover img.foto {
+  opacity: 1;
+}
+
+.image-box:hover img.lineart {
+  opacity: 0;
+}
+
+/* Link */
+.card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Rodapé */
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza)
+  );
+}
+
+/* Responsividade */
+@media (max-width: 1000px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU VERTICAL -->
+<div class="sidebar">
+  <a href="index.html"><i class="fa fa-house"></i></a>
+  <a href="galeria.html"><i class="fa fa-image"></i></a>
+  <a href="tons_pele.html"><i class="fa fa-palette"></i></a>
+  <a href="rotinas.html"><i class="fa fa-clock"></i></a>
+</div>
+
+<!-- CONTEÚDO -->
+<div class="main">
+
+<header>
+  Alétheia
+  <img src="logotipoale.png" alt="Logotipo">
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <a href="detalhe.html?img=coracao">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Coração</div>
+        <img src="coracao-lineart.png" class="lineart">
+        <img src="coracao.png" class="foto">
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="detalhe.html?img=trianguloinvertido">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Triângulo invertido</div>
+        <img src="trianguloinvertido-lineart.jpg" class="lineart">
+        <img src="trianguloinvertido.jpg" class="foto">
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="detalhe.html?img=retangular">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Retangular</div>
+        <img src="retangular-lineart.jpg" class="lineart">
+        <img src="retangular.jpg" class="foto">
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="detalhe.html?img=oval">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Oval</div>
+        <img src="oval-lineart.jpg" class="lineart">
+        <img src="oval.jpg" class="foto">
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="detalhe.html?img=longo">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Longo</div>
+        <img src="longo-lineart.jpg" class="lineart">
+        <img src="longo.jpg" class="foto">
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="detalhe.html?img=quadrado">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Quadrangular</div>
+        <img src="quadrado-lineart.jpg" class="lineart">
+        <img src="quadrado.jpg" class="foto">
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="detalhe.html?img=redondo">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Redondo</div>
+        <img src="redondo-lineart.jpg" class="lineart">
+        <img src="redondo.jpg" class="foto">
+      </div>
+    </a>
+  </div>
+
+  <div class="card">
+    <a href="detalhe.html?img=diamante">
+      <div class="image-box">
+        <div class="titulo">Rosto de formato Diamante</div>
+        <img src="diamante-lineart.jpg" class="lineart">
+        <img src="diamante.jpg" class="foto">
+      </div>
+    </a>
+  </div>
+
+</div>
+
+<footer></footer>
+
+</div>
+
+</body>
+</html>

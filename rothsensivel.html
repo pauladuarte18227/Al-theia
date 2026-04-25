@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe do Rosto</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza-medio: #a6a6a6;
+  --preto: #000000;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  color: var(--preto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza-medio)
+  );
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--branco);
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+  padding: 20px 10px;
+}
+
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.text-column {
+  width: 40%;
+  min-width: 300px;
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  color: var(--preto);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.manha-noite {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  margin-top: 15px;
+}
+
+.back-button {
+  text-align: center;
+  padding: 20px;
+}
+
+.back-button a {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  color: var(--branco);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.back-button a:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitle">Pele Seca</div>
+
+<div class="main-container">
+  <div class="text-column">
+
+<p class="manha-noite">Manhã</p>
+
+<p><strong>Limpeza:</strong> Limpeza suave e hidratante que remove impurezas, excesso de oleosidade leve e resíduos acumulados durante a noite, sem comprometer a barreira cutânea. Ajuda a manter a pele confortável e evita a sensação de repuxar típica da pele seca.</p>
+<p>Exemplos: CeraVe Limpeza Hidratante, La Roche-Posay Toleriane Dermo Nettoyant</p>
+
+<p><strong>Sérum:</strong> Sérum hidratante com ácido hialurónico que atrai e retém água na pele, melhorando a elasticidade, suavidade e aparência geral. Ajuda também a preparar a pele para os produtos seguintes.</p>
+<p>Exemplos: Vichy Minéral 89, La Roche-Posay Hyalu B5</p>
+
+<p><strong>Hidratante:</strong> Creme nutritivo rico em emolientes que reforça a barreira cutânea, reduz a descamação e previne a perda de água transepidérmica ao longo do dia, mantendo a pele protegida e confortável.</p>
+<p>Exemplos: CeraVe Creme Hidratante, Avène Nutritic Intense</p>
+
+<p><strong>Protetor solar:</strong> Proteção essencial contra os raios UVA e UVB, prevenindo envelhecimento precoce, manchas e agravamento da secura. Ajuda também a manter a integridade da pele ao longo do tempo.</p>
+<p>Exemplos: Avène Solar Creme SPF50+, La Roche-Posay Anthelios Hydrating Cream</p>
+
+<p class="manha-noite">Noite</p>
+
+<p><strong>Limpeza:</strong> Limpeza delicada que remove poluição, maquilhagem e impurezas do dia, respeitando a barreira cutânea e evitando desidratação adicional. Essencial para preparar a pele para a regeneração noturna.</p>
+<p>Exemplos: CeraVe Limpeza Hidratante, La Roche-Posay Toleriane Dermo Nettoyant</p>
+
+<p><strong>Pós-barba:</strong> Bálsamo calmante e nutritivo que reduz irritação, vermelhidão e ardor após o barbear. Ajuda a restaurar a pele e a manter o conforto imediato.</p>
+<p>Exemplos: Nivea Men Sensitive Bálsamo, Avène Cold Cream Bálsamo</p>
+
+<p><strong>Hidratante:</strong> Creme reparador mais intenso que atua durante a noite, promovendo regeneração celular, reposição de lípidos e redução da secura extrema enquanto a pele descansa.</p>
+<p>Exemplos: La Roche-Posay Nutritic Intense, CeraVe Bálsamo Reparador</p>
+
+  </div>
+</div>
+
+<div class="back-button">
+  <a href="rotinas.html">← Voltar a Rotinas</a>
+</div>
+
+<footer></footer>
+
+</body>
+</html>

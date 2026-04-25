@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe do Rosto</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza-medio: #a6a6a6;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  color: var(--azul-escuro);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(90deg, var(--azul-escuro), var(--azul-claro));
+  color: var(--branco);
+  padding: 25px;
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 3px;
+}
+
+/* Container principal da imagem e textos */
+.main-container {
+  flex: 1;
+  display: flex;
+  background: var(--cinza-medio);
+  padding: 40px;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Colunas */
+.text-column {
+  width: 25%;
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.text-column h3 {
+  color: var(--azul-escuro);
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* Coluna da imagem central */
+.main-img {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-img img {
+  max-width: 100%;
+  max-height: 80vh;
+  border: 5px solid var(--branco);
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.main-img img:hover {
+  transform: scale(1.05);
+}
+
+/* Subtítulo */
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+}
+
+/* Botão voltar */
+.back-button {
+  text-align: center;
+  padding: 20px;
+}
+
+.back-button a {
+  background: var(--azul-escuro);
+  color: var(--branco);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button a:hover {
+  background: var(--azul-claro);
+}
+
+footer {
+  height: 60px;
+  background: linear-gradient(90deg, var(--azul-escuro), var(--azul-claro));
+}
+</style>
+</head>
+
+<body>
+
+<header>Aleteia</header>
+
+<div class="subtitle">Dicas de maquilhagem</div>
+
+<div class="main-container">
+  <div class="text-column" id="pele-escura">
+    <!-- Conteúdo preenchido via JS -->
+  </div>
+
+  <div class="main-img">
+    <img id="rosto-detalhe" src="" alt="Rosto">
+  </div>
+
+  <div class="text-column" id="pele-clara">
+    <!-- Conteúdo preenchido via JS -->
+  </div>
+</div>
+
+<div class="back-button">
+  <a href="galeria.html">← Voltar à Galeria</a>
+</div>
+
+<footer></footer>
+
+<script>
+// Ler o parâmetro da URL
+const params = new URLSearchParams(window.location.search);
+const imgName = params.get('img');
+
+// Mapear nome para imagem final
+const imagens = {
+  'coracao': 'coracao.png',
+  'trianguloinvertido': 'trianguloinvertido.jpg',
+  'retangular': 'retangular.jpg',
+  'oval': 'oval.jpg',
+  'longo': 'longo.jpg',
+  'quadrado': 'quadrado.jpg',
+  'triangular': 'triangular.jpg',
+  'redondo': 'redondo.jpg',
+  'diamante': 'diamante.jpg'
+};
+
+const imgElement = document.getElementById('rosto-detalhe');
+if(imagens[imgName]){
+  imgElement.src = imagens[imgName];
+} else {
+  imgElement.src = 'coracao.png'; // default
+}
+
+// Apenas para a primeira imagem (Coração), adiciona textos laterais
+if(imgName === 'coracao'){
+  document.getElementById('pele-escura').innerHTML = `
+    <h3>Pele escura</h3>
+    Objetivo: Realçar os traços naturais e dar uma profundidade com tons ricos.<br><br>
+    <strong>Base:</strong> Uma cobertura uniforme, com acabamento luminoso.<br>
+    <strong>Contorno:</strong> Com tons quentes, um acastanhado, nas laterais da testa e abaixo das maçãs do rosto, esfumar bem.<br>
+    <strong>Blush:</strong> Utilizar tons terracota, coral intenso ou ameixa.<br>
+    <strong>Iluminador:</strong> Aplicar um dourado, bronze ou cobre, nas maçãs do rosto e de leve nas têmporas.<br>
+    <strong>Olhos:</strong> Usar sombras em tons quentes e profundos (dourado, bronze, cobre, vinho). E aplicar um delineado mais marcado ou esfumado, dando destaque ao olhar.<br>
+    <strong>Lábios:</strong> Utilizar um nude quente, castanho claro, vinho ou vermelho, para valorizar os lábios.
+  `;
+
+  document.getElementById('pele-clara').innerHTML = `
+    <h3>Pele clara</h3>
+    Objetivo: Dar cor ao rosto sem pesar o rosto.<br><br>
+    <strong>Base:</strong> De tom uniforme, com acabamento natural.<br>
+    <strong>Contorno:</strong> usa um contorno suave (1–2 tons acima da cor da pele) nas laterais da testa e um abaixo das maçãs do rosto, esfumando na direção das orelhas. O contorno tem de ser suave no queixo.<br>
+    <strong>Blush:</strong> Aplicar tons rosa suave (como a cor pêssego), nas maçãs do rosto e esfumando na horizontal.<br>
+    <strong>Iluminador:</strong> Um tom de champanhe ou pérola, no topo das maçãs do rosto e um toque de leve no arco do cupido.<br>
+    <strong>Olhos:</strong> Sombras de tons nudes (bege, taupe, rosé). Um delineado fino para dar maior profundidade ao olhar.<br>
+    <strong>Lábios:</strong> Aplicar um tom nude rosado, ou um vermelho clássico para destaque.
+  `;
+}
+</script>
+
+</body>
+</html>

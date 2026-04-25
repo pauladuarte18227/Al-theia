@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe do Rosto</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza-medio: #a6a6a6;
+  --preto: #000000;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  color: var(--preto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza-medio)
+  );
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--branco);
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+/* Subtítulo */
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+/* Container principal */
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Coluna de texto */
+.text-column {
+  width: 40%;
+  min-width: 300px;
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  color: var(--preto);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.manha-noite {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  margin-top: 15px;
+}
+
+/* Botão voltar */
+.back-button {
+  text-align: center;
+  padding: 20px;
+}
+
+.back-button a {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  color: var(--branco);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button a:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitle">Pele Oleosa</div>
+
+<div class="main-container">
+  <div class="text-column">
+
+<p class="manha-noite">Manhã</p>
+
+<p><strong>Limpeza:</strong> Utiliza-se um gel de limpeza específico para pele oleosa que ajuda a remover o excesso de sebo, reduzir o brilho e prevenir a obstrução dos poros logo desde a manhã.</p>
+<p>Exemplos: La Roche-Posay Effaclar Gel, CeraVe Gel Limpeza Espuma</p>
+
+<p><strong>Sérum (opcional):</strong> A niacinamida ajuda a controlar a produção de oleosidade, reduzir poros dilatados e melhorar a textura da pele ao longo do dia.</p>
+<p>Exemplos: The Ordinary Niacinamide 10%, La Roche-Posay Effaclar Sérum</p>
+
+<p><strong>Hidratante:</strong> Mesmo pele oleosa precisa de hidratação leve para evitar desidratação e efeito rebote de produção de sebo.</p>
+<p>Exemplos: Vichy Normaderm Anti-Acne, CeraVe Loção Facial PM</p>
+
+<p><strong>Protetor solar:</strong> Protege contra radiação UV e deve ser oil-free para não aumentar o brilho nem obstruir os poros.</p>
+<p>Exemplos: ISDIN Fusion Water Oil Control, La Roche-Posay Anthelios Airlicium</p>
+
+<p class="manha-noite">Noite</p>
+
+<p><strong>Limpeza:</strong> Remove poluição, suor, maquilhagem e excesso de oleosidade acumulados durante o dia, ajudando a prevenir acne e pontos negros.</p>
+<p>Exemplos: CeraVe Gel Limpeza Espuma, La Roche-Posay Effaclar Gel</p>
+
+<p><strong>Pós-barba:</strong> Acalma irritações e reduz vermelhidão após o barbear, ajudando a pele a recuperar.</p>
+<p>Exemplos: Nivea Men Sensitive Bálsamo, La Roche-Posay Post-Shave</p>
+
+<p><strong>Tratamento:</strong> Ativos como ácido salicílico ou retinol ajudam a desobstruir poros, reduzir borbulhas e melhorar a textura da pele durante a noite.</p>
+<p>Exemplos: La Roche-Posay Retinol B3, The Ordinary Salicylic Acid 2%</p>
+
+<p><strong>Hidratante:</strong> Creme leve oil-free que hidrata e repara a pele durante a noite sem aumentar a oleosidade.</p>
+<p>Exemplos: CeraVe Loção Facial PM, Vichy Normaderm Gel Creme</p>
+
+  </div>
+</div>
+
+<div class="back-button">
+  <a href="rotinas.html">← Voltar a Rotinas</a>
+</div>
+
+<footer></footer>
+
+</body>
+</html>

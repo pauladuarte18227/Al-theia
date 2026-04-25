@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alétheia</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --cinza: #7a7a7a;
+  --branco: #ffffff;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  overflow: hidden;
+  position: relative;
+}
+
+/* ELEMENTOS LINEART DECORATIVOS */
+.lineart {
+  position: absolute;
+  stroke: var(--azul-claro);
+  stroke-width: 2;
+  fill: none;
+  opacity: 0.6;
+}
+
+/* Caixa principal */
+.intro {
+  text-align: center;
+  background: var(--branco);
+  padding: 70px 100px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  border: 1px solid #e6e6e6;
+  animation: fadeIn 1s ease;
+  position: relative;
+  z-index: 2;
+}
+
+/* Título */
+.intro h1 {
+  font-size: 80px;
+  color: var(--azul-escuro);
+  letter-spacing: 5px;
+}
+
+/* Linha decorativa */
+.intro hr {
+  width: 60px;
+  margin: 25px auto;
+  border: none;
+  height: 2px;
+  background: var(--azul-claro);
+}
+
+/* Subtítulo */
+.intro p {
+  font-size: 20px;
+  color: var(--cinza);
+}
+
+/* Botão */
+.intro a {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 14px 40px;
+  font-size: 18px;
+  text-decoration: none;
+  color: var(--branco);
+  background: var(--azul-escuro);
+  border-radius: 30px;
+  border: 2px solid var(--azul-escuro);
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.intro a:hover {
+  background: var(--branco);
+  color: var(--azul-escuro);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .intro {
+    padding: 40px 25px;
+  }
+
+  .intro h1 {
+    font-size: 50px;
+  }
+
+  .intro p {
+    font-size: 16px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LINEART DECORATIVO -->
+
+<!-- Círculo lineart -->
+<svg class="lineart" width="300" height="300" style="top:10%; left:5%;">
+  <circle cx="150" cy="150" r="120"></circle>
+</svg>
+
+<!-- Linhas onduladas -->
+<svg class="lineart" width="400" height="200" style="bottom:10%; right:5%;">
+  <path d="M0,100 Q100,0 200,100 T400,100"></path>
+</svg>
+
+<!-- Formas geométricas -->
+<svg class="lineart" width="250" height="250" style="top:70%; left:10%;">
+  <rect x="50" y="50" width="150" height="150" rx="20"></rect>
+</svg>
+
+<!-- Caixa principal -->
+<div class="intro">
+  <h1>Alétheia</h1>
+  <hr>
+  <p>Descubra o formato do seu rosto</p>
+  <a href="galeria.html">Entrar</a>
+</div>
+
+</body>
+</html>

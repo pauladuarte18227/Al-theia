@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Detalhe do Rosto</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza-medio: #a6a6a6;
+  --preto: #000000;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  color: var(--preto);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza-medio)
+  );
+  text-align: center;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--branco);
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+/* Subtítulo */
+.subtitle {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+/* Container principal */
+.main-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Coluna de texto */
+.text-column {
+  width: 40%;
+  min-width: 300px;
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  color: var(--preto);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.manha-noite {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--azul-escuro);
+  margin-top: 15px;
+}
+
+/* Botão voltar */
+.back-button {
+  text-align: center;
+  padding: 20px;
+}
+
+.back-button a {
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+  color: var(--branco);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button a:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza-medio));
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitle">Pele Mista</div>
+
+<div class="main-container">
+  <div class="text-column">
+
+<p class="manha-noite">Manhã</p>
+
+<p><strong>Limpeza:</strong> Gel equilibrante que ajuda a controlar a oleosidade na zona T sem agredir as zonas mais secas da pele. Remove impurezas acumuladas durante a noite e prepara a pele para os passos seguintes.</p>
+<p>Exemplos: CeraVe Gel Limpeza Espuma, Avène Cleanance Gel</p>
+
+<p><strong>Hidratante:</strong> Textura leve que hidrata sem pesar, equilibrando as zonas secas e evitando excesso de brilho nas zonas oleosas. Ajuda a manter a barreira cutânea saudável ao longo do dia.</p>
+<p>Exemplos: CeraVe Loção Facial, Vichy Aqualia Light</p>
+
+<p><strong>Protetor solar:</strong> Oil-free essencial para proteger contra raios UV, prevenir manchas e evitar o envelhecimento precoce. Deve ser leve para não obstruir os poros.</p>
+<p>Exemplos: La Roche-Posay Anthelios Oil Control, ISDIN Fusion Water Oil Control</p>
+
+<p class="manha-noite">Noite</p>
+
+<p><strong>Limpeza:</strong> Limpeza profunda para remover poluição, suor, maquilhagem e protetor solar acumulados ao longo do dia, ajudando a evitar obstrução dos poros.</p>
+<p>Exemplos: CeraVe Gel Limpeza, La Roche-Posay Effaclar Gel</p>
+
+<p><strong>Tratamento:</strong> Cuidados diferentes por zona: nas áreas oleosas usar ingredientes como ácido salicílico ou niacinamida para controlar o sebo; nas áreas secas usar séruns hidratantes para restaurar conforto.</p>
+<p>Exemplos: The Ordinary Niacinamide 10%, La Roche-Posay Effaclar Duo+, The Ordinary Hyaluronic Acid</p>
+
+<p><strong>Hidratante:</strong> Creme equilibrante que hidrata sem pesar, ajudando a reparar a pele durante a noite e a manter o equilíbrio entre zonas secas e oleosas.</p>
+<p>Exemplos: Bioderma Sébium Hydra, CeraVe Loção Facial PM</p>
+
+  </div>
+</div>
+
+<div class="back-button">
+  <a href="rotinas.html">← Voltar a Rotinas</a>
+</div>
+
+<footer></footer>
+
+</body>
+</html>

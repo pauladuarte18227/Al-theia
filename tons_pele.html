@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Alétheia - Tons de Pele</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --branco: #ffffff;
+  --cinza: #a6a6a6;
+}
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", Times, serif;
+  background: var(--branco);
+  text-align: center;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza));
+    color: white;
+    padding: 30px;
+    text-align: center;
+    font-size: 85px;
+    letter-spacing: 4px;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* Subtítulo Tipos de Pele */
+.subtitulo-pele {
+  color: var(--azul-escuro);
+  font-weight: bold;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+/* Conteúdo */
+.container {
+  padding: 50px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Bloco de tom de pele */
+.tom-pele {
+  background: #f5f5f5;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tom-pele h2 {
+  color: var(--azul-escuro);
+  margin-bottom: 15px;
+}
+
+.subtitulo {
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+/* Paleta de cores */
+.cores, .cores-maquiagem {
+  display: flex;
+  gap: 15px;
+  margin: 10px auto 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cor {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid var(--cinza);
+  flex-shrink: 0;
+}
+
+/* Texto de dicas */
+.dicas {
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Botão voltar */
+.botao-voltar {
+  display: inline-block;
+  margin: 30px auto;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza));
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.botao-voltar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Rodapé */
+footer {
+  height: 60px;
+  background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro), var(--cinza));
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .tom-pele {
+    padding: 20px;
+  }
+  .dicas {
+    font-size: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>Alétheia</header>
+
+<div class="subtitulo-pele">Tipos de Pele</div>
+
+<div class="container">
+
+  <!-- Peles Claras (Fototipos I e II) -->
+  <div class="tom-pele">
+    <h2>Peles Claras (Fototipos I e II)</h2>
+    <div class="dicas">
+      Focam-se em tons delicados para não "pesar" no rosto.<br>
+      <strong>Subtom Frio:</strong> Aposte em rosas suaves, prateados, cinzas e batons em tons de bagas ou nude rosado.<br>
+      <strong>Subtom Quente:</strong> Prefira pêssego, corais, sombras douradas ou champanhe e batons terracota leves.<br>
+      <strong>Dica:</strong> O blush rosado ou pêssego é essencial para dar um aspeto saudável.
+    </div>
+
+    <div class="subtitulo">Cores de pele sugeridas:</div>
+    <div class="cores">
+      <div class="cor" style="background:#fff5f5;" title="Muito Clara - Frio"></div>
+      <div class="cor" style="background:#ffe5d1;" title="Clara - Quente"></div>
+    </div>
+
+    <div class="subtitulo">Cores de maquiagem sugeridas:</div>
+    <div class="cores-maquiagem">
+      <div class="cor" style="background:#ffc0cb;"></div>
+      <div class="cor" style="background:#c0c0c0;"></div>
+      <div class="cor" style="background:#808080;"></div>
+      <div class="cor" style="background:#db7093;"></div>
+      <div class="cor" style="background:#ffd1a9;"></div>
+      <div class="cor" style="background:#ff7f50;"></div>
+      <div class="cor" style="background:#f7e7b3;"></div>
+      <div class="cor" style="background:#e2725b;"></div>
+    </div>
+  </div>
+
+  <!-- Peles Médias e Amendoadas (Fototipos III e IV) -->
+  <div class="tom-pele">
+    <h2>Peles Médias e Amendoadas (Fototipos III e IV)</h2>
+    <div class="dicas">
+      São as peles mais versáteis, que suportam cores mais vibrantes.<br>
+      <strong>Sombras:</strong> Tons de bronze, cobre, verde-oliva e beringela realçam muito o olhar.<br>
+      <strong>Blush:</strong> Tons de terra, malva ou bronzeadores (bronzer) para definir o rosto.<br>
+      <strong>Batons:</strong> Vermelhos abertos, vinhos e tons de caramelo.<br>
+    </div>
+
+    <div class="subtitulo">Cores de pele sugeridas:</div>
+    <div class="cores">
+      <div class="cor" style="background:#f5d0a9;"></div>
+      <div class="cor" style="background:#d2a679;"></div>
+      <div class="cor" style="background:#c68642;"></div>
+    </div>
+
+    <!-- ADICIONADO -->
+    <div class="subtitulo">Cores de maquiagem sugeridas:</div>
+    <div class="cores-maquiagem">
+      <div class="cor" style="background:#cd7f32;"></div>
+      <div class="cor" style="background:#b87333;"></div>
+      <div class="cor" style="background:#808000;"></div>
+      <div class="cor" style="background:#800020;"></div>
+      <div class="cor" style="background:#a0522d;"></div>
+      <div class="cor" style="background:#8b0000;"></div>
+      <div class="cor" style="background:#d2691e;"></div>
+    </div>
+  </div>
+
+  <!-- Peles Escuras e Retintas (Fototipos V e VI) -->
+  <div class="tom-pele">
+    <h2>Peles Escuras e Retintas (Fototipos V e VI)</h2>
+    <div class="dicas">
+      O objetivo aqui é a pigmentação alta para que a cor apareça sem ficar baça.<br>
+      <strong>Sombras:</strong> Azul-marinho, esmeralda, beringela e metalizados.<br>
+      <strong>Blush:</strong> Laranja intenso, fúcsia ou vinho profundo.<br>
+      <strong>Batons:</strong> Castanhos chocolate, roxos, vinhos escuros.
+    </div>
+
+    <div class="subtitulo">Cores de pele sugeridas:</div>
+    <div class="cores">
+      <div class="cor" style="background:#8d5524;"></div>
+      <div class="cor" style="background:#3d1f1f;"></div>
+    </div>
+
+    <!-- ADICIONADO -->
+    <div class="subtitulo">Cores de maquiagem sugeridas:</div>
+    <div class="cores-maquiagem">
+      <div class="cor" style="background:#000080;"></div>
+      <div class="cor" style="background:#50c878;"></div>
+      <div class="cor" style="background:#614051;"></div>
+      <div class="cor" style="background:#ff4500;"></div>
+      <div class="cor" style="background:#ff1493;"></div>
+      <div class="cor" style="background:#4b0082;"></div>
+      <div class="cor" style="background:#3b2f2f;"></div>
+    </div>
+  </div>
+
+</div>
+
+<a href="galeria.html" class="botao-voltar">Voltar à Galeria</a>
+
+<footer></footer>
+
+</body>
+</html>

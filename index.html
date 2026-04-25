@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alétheia</title>
+
+<style>
+:root {
+  --azul-escuro: #0036ad;
+  --azul-claro: #71b7ff;
+  --cinza: #7a7a7a;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* FUNDO */
+body {
+  height: 100vh;
+  overflow: hidden;
+  font-family: "Times New Roman", Times, serif;
+  position: relative;
+}
+
+/* fundo com transparência */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, 
+    var(--azul-escuro), 
+    var(--azul-claro), 
+    var(--cinza)
+  );
+  opacity: 0.85;
+  z-index: -1;
+}
+
+/* CENTRO */
+.header {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 100;
+}
+
+/* TEXTO */
+.title {
+  font-size: 140px;
+  color: white;
+  text-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  letter-spacing: 4px;
+}
+
+.quote {
+  margin-top: 10px;
+  font-size: 32px;
+  color: rgba(255,255,255,0.9);
+
+  /* 🔥 SOMBRA ADICIONADA (única alteração) */
+  text-shadow: 0 2px 6px rgba(0,0,0,0.5),
+               0 8px 20px rgba(0,0,0,0.35);
+}
+
+/* 🔥 BOTÃO COM SOMBRA (única alteração anterior mantida) */
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 22px 60px;
+  border-radius: 60px;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+
+  color: white;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4),
+              0 2px 6px rgba(0,0,0,0.3);
+
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.08);
+}
+
+/* IMAGENS */
+.sticker {
+  position: absolute;
+  width: 140px;
+  filter: drop-shadow(0 10px 12px rgba(0,0,0,0.35));
+  transform: rotate(var(--r));
+  transition: transform 0.3s ease;
+}
+
+.sticker:hover {
+  transform: scale(1.1) rotate(var(--r));
+  z-index: 50;
+}
+
+/* tamanhos */
+.s1 { width: 100px; }
+.s2 { width: 140px; }
+.s3 { width: 170px; }
+.s4 { width: 80px; }
+.s5 { width: 230px; }
+.s6 { width: 260px; }
+.s7 { width: 230px; }
+
+/* POSIÇÕES */
+.img1  { top: 8%; left: 6%;   --r: 10deg; }
+.img2  { top: 2%; left: 58%;  --r: 15deg; }
+.img3  { top: 56%; right: 26%; --r: 18deg; }
+
+.img4  { top: 32%; left: 16%; --r: 10deg; }
+.img5  { top: 30%; right: 5%; --r: 0deg; }
+.img6  { top: 8%; left: 28%; --r: -8deg; }
+
+.img7  { top: 52%; left: 0%; --r: 1deg; }
+.img8  { top: 50%; left: 50%; --r: 0deg; }
+
+.img9  { top: 10%; right:0%; --r: -30deg; }
+
+.img10 { top: 42%; left: 38%; --r: 20deg; }
+.img11 { top: 78%; right: 6%; --r: -5deg; }
+
+.img12 { top: 70%; left: 25%; transform: translateX(-50%) rotate(7deg); }
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1 class="title">Alétheia</h1>
+  <p class="quote">Consultoria de beleza — realçar, não esconder.</p>
+  <a href="galeria.html" class="button">Entrar</a>
+</div>
+
+<img src="esponja.png" class="sticker img1 s2" alt="Esponja">
+<img src="labios.png" class="sticker img2 s3" alt="Lábios">
+<img src="espelho.png" class="sticker img3 s4" alt="Espelho">
+<img src="lapis.png" class="sticker img4 s2" alt="Lápis">
+<img src="boneca.png" class="sticker img5 s5" alt="Boneca">
+<img src="boneca2.png" class="sticker img6 s3" alt="Boneca">
+<img src="boneca3.png" class="sticker img7 s2" alt="Boneca">
+<img src="boneca4.png" class="sticker img8 s6" alt="Boneca">
+<img src="corretor.png" class="sticker img9 s1" alt="Corretor">
+<img src="paleta.png" class="sticker img10 s3" alt="Paleta">
+<img src="creme.png" class="sticker img11 s2" alt="Creme">
+<img src="maquilhagem.png" class="sticker img12 s7" alt="Maquilhagem">
+
+</body>
+</html>
